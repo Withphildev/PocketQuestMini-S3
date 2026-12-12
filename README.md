@@ -6,6 +6,8 @@ A cozy pocket-sized fantasy RPG for the M5Stack StickS3, featuring motion combat
 
 [Download v1.0.0](https://github.com/Withphildev/PocketQuestMini-S3/releases/tag/v1.0.0). Target: **M5Stack StickS3 with 8 MiB flash and 8 MiB PSRAM only**. This is the first public Mini release, based on the owner's accepted v0.1.32 game. PocketQuestMini is standalone; transfer to a future full PocketQuest game is not implemented.
 
+**M5Stack firmware catalog:** Search for **PocketQuest Mini S3** by `Withphildev`. **v1.0.0** is published and publicly available.
+
 Choose exactly one firmware package, both flashed at **0x0000**:
 
 | Package | Use | Effect |
